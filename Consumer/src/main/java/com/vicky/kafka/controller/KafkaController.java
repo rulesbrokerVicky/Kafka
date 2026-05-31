@@ -24,3 +24,8 @@ public class KafkaController {
 		return new ResponseEntity<String>(response,HttpStatus.OK);
 	}
 }
+
+/*
+ *hello buddy
+ */
+
